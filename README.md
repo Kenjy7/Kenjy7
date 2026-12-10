@@ -24,7 +24,7 @@ Ik bouwde de voorbije jaren websites, interne tools en SaaS-platformen voor klan
  
 ## Waar ik nu aan werk
  
-- Bijleren over data en AI
+- Agentic software development: software bouwen samen met AI-agents, van idee tot werkende app
 - Werken met open data: Gemeentekompas verder uitbreiden met meer cijfers van Statbel
  
 ## Contact
